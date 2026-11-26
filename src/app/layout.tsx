@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   // AEGIS website ownership verification
 
   other: {
-    "rakshak-verification": "b89b110eb462d4899da19b65a6531af4",
+    "rakshak-verification": "926c6cac37f31c0c402dbc091c46a156",
   },
 
   openGraph: {
